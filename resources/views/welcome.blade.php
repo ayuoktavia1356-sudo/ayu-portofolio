@@ -1,6 +1,6 @@
 <?php
 // index.php - Data Portofolio Anda
-$nama_lengkap = "steve aprilio";
+$nama_lengkap = "ayu oktavia";
 $posisi = "Full Stack Web Developer";
 $lokasi = "sintang, Indonesia";
 $email = "steve@dev.com";
